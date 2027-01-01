@@ -1,0 +1,105 @@
+{
+  "schema_version": "open-library-symbol-redirects/v1",
+  "package": "theia-silicon",
+  "version": "0.1.0",
+  "canonical_source_revision": "5afb596f5ac9c4370be84dd14946272c01207e23",
+  "entry_count": 12,
+  "entries": [
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws.PC_01_dual_rail_shannon_mux_selects_active_rail_with_zero_bleed",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_01_dual_rail_shannon_mux_selects_active_rail_with_zero_bleed",
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws.PC_02_quadratic_fanout_repeater_preserves_latch_and_propagates_without_read_disturb",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_02_quadratic_fanout_repeater_preserves_latch_and_propagates_without_read_disturb",
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws.PC_03_ol3_sensory_power_gated_motor_relay_zero_dark_and_powered_readout",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_03_ol3_sensory_power_gated_motor_relay_zero_dark_and_powered_readout",
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws.PC_04_backward_active_cone_elimination_preserves_all_time_trajectory",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_04_backward_active_cone_elimination_preserves_all_time_trajectory",
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws.PC_05_forward_bisimulation_quotient_preserves_observable_trace",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_05_forward_bisimulation_quotient_preserves_observable_trace",
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws.PC_06_cegar_leaking_witness_forbids_sound_quotient_merge",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaProgramCompilerLaws",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_06_cegar_leaking_witness_forbids_sound_quotient_merge",
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws.SHL_01_symbolic_bisimulation_inductive_fixed_point_implies_all_word_trace_equality",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_01_symbolic_bisimulation_inductive_fixed_point_implies_all_word_trace_equality",
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws.SHL_02_symbolic_unobservable_register_projection_soundness_across_arbitrary_width",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_02_symbolic_unobservable_register_projection_soundness_across_arbitrary_width",
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws.SHL_03_symbolic_clone_substitution_preserves_all_time_mealy_trace",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_03_symbolic_clone_substitution_preserves_all_time_mealy_trace",
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws.SHL_04_positive_cone_coprocessor_busy_interlock_holds_caller_latch_and_blocks_commit",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_04_positive_cone_coprocessor_busy_interlock_holds_caller_latch_and_blocks_commit",
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws.SHL_05_positive_cone_coprocessor_done_handover_commits_result_vs_stuck_busy_quench",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_05_positive_cone_coprocessor_done_handover_commits_result_vs_stuck_busy_quench",
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "kind": "theorem",
+      "disposition": "retained"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws.SHL_06_sm83_scratch_register_overwrite_induces_exact_mealy_bisimulation",
+      "canonical_module": "AtlasTheory.OrganismDynamics.TheiaSymbolicAndHybridLifterLaws",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_06_isa_scratch_register_overwrite_induces_exact_mealy_bisimulation",
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "kind": "theorem",
+      "disposition": "retained_renamed"
+    }
+  ]
+}

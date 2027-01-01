@@ -1,0 +1,550 @@
+{
+  "authored_count": 12,
+  "authored_declaration_count": 12,
+  "authored_theorem_count": 12,
+  "b3_metadata_dimensions": [
+    "authorship",
+    "compiler_or_tactic_generation",
+    "scientific_role",
+    "mathematical_extent",
+    "quantitative_non_vacuity",
+    "package_ownership",
+    "stable_identity",
+    "source_provenance"
+  ],
+  "compiler_auxiliary_count": 0,
+  "count": 12,
+  "declaration_count": 12,
+  "deduplicated_aux_accounting": [],
+  "deduplicated_repeat_count": 0,
+  "entries": [
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 113,
+      "file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.ProgramCompilerLaws",
+      "name": "TheiaSilicon.ProgramCompilerLaws.PC_01_dual_rail_shannon_mux_selects_active_rail_with_zero_bleed",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.ProgramCompilerLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_01_dual_rail_shannon_mux_selects_active_rail_with_zero_bleed",
+      "public_line": 57,
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+        "public_line": 57,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_01_dual_rail_shannon_mux_selects_active_rail_with_zero_bleed",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_01_dual_rail_shannon_mux_selects_active_rail_with_zero_bleed",
+      "start_line": 57,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 192,
+      "file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.ProgramCompilerLaws",
+      "name": "TheiaSilicon.ProgramCompilerLaws.PC_02_quadratic_fanout_repeater_preserves_latch_and_propagates_without_read_disturb",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.ProgramCompilerLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_02_quadratic_fanout_repeater_preserves_latch_and_propagates_without_read_disturb",
+      "public_line": 115,
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+        "public_line": 115,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_02_quadratic_fanout_repeater_preserves_latch_and_propagates_without_read_disturb",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_02_quadratic_fanout_repeater_preserves_latch_and_propagates_without_read_disturb",
+      "start_line": 115,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 244,
+      "file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.ProgramCompilerLaws",
+      "name": "TheiaSilicon.ProgramCompilerLaws.PC_03_ol3_sensory_power_gated_motor_relay_zero_dark_and_powered_readout",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.ProgramCompilerLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_03_ol3_sensory_power_gated_motor_relay_zero_dark_and_powered_readout",
+      "public_line": 194,
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+        "public_line": 194,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_03_ol3_sensory_power_gated_motor_relay_zero_dark_and_powered_readout",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_03_ol3_sensory_power_gated_motor_relay_zero_dark_and_powered_readout",
+      "start_line": 194,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 284,
+      "file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.ProgramCompilerLaws",
+      "name": "TheiaSilicon.ProgramCompilerLaws.PC_04_backward_active_cone_elimination_preserves_all_time_trajectory",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.ProgramCompilerLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_04_backward_active_cone_elimination_preserves_all_time_trajectory",
+      "public_line": 248,
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+        "public_line": 248,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_04_backward_active_cone_elimination_preserves_all_time_trajectory",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_04_backward_active_cone_elimination_preserves_all_time_trajectory",
+      "start_line": 248,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 306,
+      "file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.ProgramCompilerLaws",
+      "name": "TheiaSilicon.ProgramCompilerLaws.PC_05_forward_bisimulation_quotient_preserves_observable_trace",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.ProgramCompilerLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_05_forward_bisimulation_quotient_preserves_observable_trace",
+      "public_line": 298,
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+        "public_line": 298,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_05_forward_bisimulation_quotient_preserves_observable_trace",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_05_forward_bisimulation_quotient_preserves_observable_trace",
+      "start_line": 298,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 323,
+      "file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.ProgramCompilerLaws",
+      "name": "TheiaSilicon.ProgramCompilerLaws.PC_06_cegar_leaking_witness_forbids_sound_quotient_merge",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.ProgramCompilerLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+      "public_fqn": "TheiaSilicon.ProgramCompilerLaws.PC_06_cegar_leaking_witness_forbids_sound_quotient_merge",
+      "public_line": 308,
+      "public_module": "TheiaSilicon.ProgramCompilerLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/ProgramCompilerLaws.lean",
+        "public_line": 308,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_06_cegar_leaking_witness_forbids_sound_quotient_merge",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.ProgramCompilerLaws.PC_06_cegar_leaking_witness_forbids_sound_quotient_merge",
+      "start_line": 308,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 96,
+      "file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "name": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_01_symbolic_bisimulation_inductive_fixed_point_implies_all_word_trace_equality",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_01_symbolic_bisimulation_inductive_fixed_point_implies_all_word_trace_equality",
+      "public_line": 87,
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+        "public_line": 87,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_01_symbolic_bisimulation_inductive_fixed_point_implies_all_word_trace_equality",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_01_symbolic_bisimulation_inductive_fixed_point_implies_all_word_trace_equality",
+      "start_line": 87,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 139,
+      "file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "name": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_02_symbolic_unobservable_register_projection_soundness_across_arbitrary_width",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_02_symbolic_unobservable_register_projection_soundness_across_arbitrary_width",
+      "public_line": 125,
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+        "public_line": 125,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_02_symbolic_unobservable_register_projection_soundness_across_arbitrary_width",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_02_symbolic_unobservable_register_projection_soundness_across_arbitrary_width",
+      "start_line": 125,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 196,
+      "file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "name": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_03_symbolic_clone_substitution_preserves_all_time_mealy_trace",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_03_symbolic_clone_substitution_preserves_all_time_mealy_trace",
+      "public_line": 181,
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+        "public_line": 181,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_03_symbolic_clone_substitution_preserves_all_time_mealy_trace",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_03_symbolic_clone_substitution_preserves_all_time_mealy_trace",
+      "start_line": 181,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 251,
+      "file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "name": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_04_positive_cone_coprocessor_busy_interlock_holds_caller_latch_and_blocks_commit",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_04_positive_cone_coprocessor_busy_interlock_holds_caller_latch_and_blocks_commit",
+      "public_line": 200,
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+        "public_line": 200,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_04_positive_cone_coprocessor_busy_interlock_holds_caller_latch_and_blocks_commit",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_04_positive_cone_coprocessor_busy_interlock_holds_caller_latch_and_blocks_commit",
+      "start_line": 200,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 367,
+      "file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "name": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_05_positive_cone_coprocessor_done_handover_commits_result_vs_stuck_busy_quench",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_05_positive_cone_coprocessor_done_handover_commits_result_vs_stuck_busy_quench",
+      "public_line": 253,
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+        "public_line": 253,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_05_positive_cone_coprocessor_done_handover_commits_result_vs_stuck_busy_quench",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_05_positive_cone_coprocessor_done_handover_commits_result_vs_stuck_busy_quench",
+      "start_line": 253,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 409,
+      "file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "name": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_06_isa_scratch_register_overwrite_induces_exact_mealy_bisimulation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+        "owning_package": "theia-silicon",
+        "owning_root_namespace": "TheiaSilicon"
+      },
+      "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+      "public_fqn": "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_06_isa_scratch_register_overwrite_induces_exact_mealy_bisimulation",
+      "public_line": 392,
+      "public_module": "TheiaSilicon.SymbolicAndHybridLifterLaws",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-silicon",
+        "public_file": "TheiaSilicon/SymbolicAndHybridLifterLaws.lean",
+        "public_line": 392,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_06_isa_scratch_register_overwrite_induces_exact_mealy_bisimulation",
+      "stable_identity": "urn:theia-silicon:thm:TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_06_isa_scratch_register_overwrite_induces_exact_mealy_bisimulation",
+      "start_line": 392,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    }
+  ],
+  "extent_stratification_summary": {
+    "all_declaration_extents": {
+      "law": 12
+    },
+    "classifier": "pti_extent_classifier/v1 (ConstantInfo.type Meta.forallTelescope)",
+    "primary_theorem_extents": {
+      "law": 12
+    }
+  },
+  "lazy_upstream_aux_accounting": [],
+  "lazy_upstream_aux_count": 0,
+  "module_count": 2,
+  "origin_policy": "compiled_public_package_owned_declarations_only",
+  "package": "theia-silicon",
+  "ranking_policy": "primary_source_declarations_first_then_compiler_auxiliaries",
+  "release_provenance": {
+    "canonical_source_revision": "0000000000000000000000000000000000000000",
+    "export_specification_digest": "06666cf3db4c16934251656bec4a4360342f5a4c7923ce56665accf6d9c8734f",
+    "export_toolchain_digest": "0ef8e27f12f49e47b5d6496447c7c29927f496b10c924959183771e7c9cbd8dd",
+    "export_toolchain_revision": "0000000000000000000000000000000000000000"
+  },
+  "root_namespace": "TheiaSilicon",
+  "schema_version": "open-library-public-theorem-index/v2-b3",
+  "version": "0.1.6"
+}

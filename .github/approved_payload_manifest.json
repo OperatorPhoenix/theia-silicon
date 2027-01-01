@@ -1,0 +1,39 @@
+{
+  "dist_info_files": {
+    "theia_silicon-0.1.6.dist-info/METADATA": "789c4a8c28e903e5762681949a795547e7df03d0cf455ec68559aa877843331f",
+    "theia_silicon-0.1.6.dist-info/RECORD": "ef315204ced534f84a03549218295a220db77e632dbf93280237ce6d9822a5f5",
+    "theia_silicon-0.1.6.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "theia_silicon-0.1.6.dist-info/entry_points.txt": "7abc0a4edf4ab0e506532a3f6503373fd69a95fa3c6dfd96b1a782744216d98d",
+    "theia_silicon-0.1.6.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "theia_silicon-0.1.6.dist-info/top_level.txt": "2baa69d011b96ca6bf2b25f3deffbd930b0957181e29afa03e563677c5ad88cb"
+  },
+  "dist_name": "theia-silicon",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 11,
+  "installed_files": {
+    "theia_silicon/__init__.py": "9cb3e54ddde25d5e6eb68a8cc4c82498e9f63a4ad9e13d43626068b6ab6c9a36",
+    "theia_silicon/__main__.py": "d9ec7ce322363a88c9c8355fc42f35b238ee92f1c3a7373fdeeac488b579ca8a",
+    "theia_silicon/benchmarks.py": "d4510a7e5c5e47e99ff2a1e6e06dec7782efbd8d0081b1761af8be76defc0f83",
+    "theia_silicon/cli.py": "a7e521481a1f008c00d0a86f24c895b78d34bc7caf14b27e966c6d09f4ead6db",
+    "theia_silicon/compiler.py": "0d16b22fde89c8dbf1ef6f0e91544f893e0fbab2837c96dc96485216fa6eb867",
+    "theia_silicon/coprocessor.py": "14c408c4bc208f1d3c9f852443e5e0a995a076e037876fb33d1d0c2bd7f925c4",
+    "theia_silicon/demos.py": "6fc66c8ca9cd9a6028f24faa326a00a9337e13f09f45bac2ed23a9f88437e890",
+    "theia_silicon/eda.py": "190213150346e0445ef8bc3ce836d3a598cdc2d8530f6b6d5dc3ea80a5d31c29",
+    "theia_silicon/fsm_and_blocks.py": "2a372d176744c320a508a73e7c34ac3716e892975d22d08d21e065322671d05f",
+    "theia_silicon/semantic_c14.py": "d5b18f574444fac6896176c78d0e63292522698898dc401885ef308efa890c8f",
+    "theia_silicon/spoke.py": "59c04060b23fd9fb3f3f91d038ba582db3f0060c7f191ff9eaeaa6f3888ae752"
+  },
+  "py_pkg": "theia_silicon",
+  "repo": "theia-silicon",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "71b0bb90e22d8ed240c7096bfbc06b67323731225b735b37ac3405015af4de07",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "924db5ece6fe42f19ddaf09b2193b88dd7f4161c9aeafcf016b15c8231024241",
+    "pyproject.toml": "7be280bacac44e8463e1db6a9044813569752afc8f08dd655ba920dad28635f4"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.6",
+  "wheel_dist_info_sha256": "3492313e42906fa162db92408876ecc43adb33dbb254fbb096554d6cbb3e2067",
+  "wheel_installed_payload_sha256": "755e72357d58bc5aa13d853c47cd189a16a4df1c07e6a2a8e5589dd79c7dade9"
+}

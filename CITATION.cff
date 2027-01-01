@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'THEIA Silicon (theia-silicon): Typed Bounded Python-to-Hypergraph Compiler, ROBDD/CEGAR Quotient,
+  and Clockless Verilog Spoke'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/theia-silicon
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/theia-silicon/blob/main/LICENSE
+abstract: Installable hardware-compilation spoke over `theia-dynamics` and `arche-dynamics` lowering bounded
+  control programs into dual-rail positive-cone hypergraphs and synthesizable Verilog RTL, with forward-bisimulation
+  state compression, CEGAR leak refusal, and fail-closed incomplete-quotient propagation.
+keywords:
+- theia-silicon
+- asynchronous-circuits
+- hardware-verification
+- robdd
+- cegar
+- verilog
+- lean4
+references:
+- type: report
+  title: 'P02: Positive-Cone Clockless Computation'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P02_clockless_silicon_hardware_and_algorithms.md

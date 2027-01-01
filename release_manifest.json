@@ -1,0 +1,145 @@
+{
+  "artifact_digests": {
+    "citation_cff_sha256": "71b0bb90e22d8ed240c7096bfbc06b67323731225b735b37ac3405015af4de07",
+    "dist/theia_silicon-0.1.0-py3-none-any.whl": "a32e3a3162ca7736e01bb6e208fb43acead8a7eb916b537971dd091dd18294ad",
+    "dist/theia_silicon-0.1.0.tar.gz": "78bd23bc25e8c9bfacaceaaba539e312baf37a07db69bdb41f76050185bfcf82",
+    "lake-manifest.json": "b90671faa3282e35a771e01708ac34037e7e89ed9b49054787584ba6bbbe1dd2",
+    "lakefile.toml": "ac5f29afb39c7abe009bde5ccd7154944c68c102ab8307ceb2ba86eab7ce1ca3",
+    "public_theorem_index.json": "ee3fe0e720ce0dba8157d11c9347f7786ff00b0f125b185e9802b7f3245b3913",
+    "public_theorem_index_sha256": "ab57e0f6d90abaf517c71404c92cf88ec501b5d226160e0ad5e3907cd56a1d4a",
+    "pyproject.toml": "4f59f7ed7b673b201c5bcfeed9360a0e2ba50e421721b279aad1fd3b43c203c6",
+    "sdist_sha256": "89909607ff68e3c8974a163b42f7d28e63c3ceafda63780b053afed517664f0a",
+    "symbol_redirects.json": "5a222c779c25b01817be0abc37c78102999c24de01986e79a7ce081a9690f214",
+    "wheel_sha256": "945decb0ce18ec90d76a4b96a6f5db5505d38690fe0a9f5d2fd7ce748c404273"
+  },
+  "b2_b4_hardening": {
+    "compiler_u_full_ex_exact_dyadic": true,
+    "limit_denominator_eliminated": true,
+    "semantic_c14_v3_integrated": true
+  },
+  "b3_index_hygiene": {
+    "authored_count": 12,
+    "compiler_auxiliary_count": 0,
+    "count": 12,
+    "deduplicated_repeat_count": 0,
+    "lazy_upstream_aux_count": 0,
+    "public_theorem_index_sha256": "ab57e0f6d90abaf517c71404c92cf88ec501b5d226160e0ad5e3907cd56a1d4a",
+    "schema_version": "open-library-public-theorem-index/v2-b3"
+  },
+  "github_org": "OperatorPhoenix",
+  "github_repository_slug": "theia-silicon",
+  "intended_public_release_date": "2027-01-01",
+  "known_mathematical_boundaries": [
+    {
+      "category": "regime_condition",
+      "id": "TSIL-B01",
+      "summary": "Mode-A spatial compilation and ROBDD quotienting target statically bounded Bool/UInt/Int/Enum/FixedArray registers and statically bounded control flow; unbounded heap/recursion/float constructs are refused fail-closed via TheiaRefusal (PROG-UNBOUNDED-TYPE / PROG-UNBOUNDED-CONTROL).",
+      "title": "Bounded-Type & Bounded-Control Compilation Scope",
+      "witnesses": [
+        "TheiaSilicon.ProgramCompilerLaws.PC_05_forward_bisimulation_quotient_preserves_observable_trace"
+      ]
+    },
+    {
+      "category": "sharp_wall",
+      "id": "TSIL-B02",
+      "summary": "Whenever a CEGAR leaking_witness exhibits two reachable states differing on a state bit with diverging observable traces, merging those states is provably unsound (PC_06); symbolic ROBDD quotients must halt as bounded_incomplete if reachability or bisimulation budgets do not close.",
+      "title": "Incompressibility & Non-Markovian Interlock Lower Bound (PC_06)",
+      "witnesses": [
+        "TheiaSilicon.ProgramCompilerLaws.PC_06_cegar_leaking_witness_forbids_sound_quotient_merge"
+      ]
+    },
+    {
+      "category": "regime_condition",
+      "id": "TSIL-B03",
+      "summary": "Wave-1 theia-silicon ships executable Python compilers for typed bounded software, ROBDD/CEGAR quotients, Mode-A/B hybrid co-processors, QDI/ALU/CPU/ECC/Horn-SAT/Datalog/CRN/Kirchhoff blocks, Verilog RTL, and EDA DRC. Cryogenic QEC (R68/R82) and +/-50% Pelgrom analog silicon (R80) remain Lean-proved Wave-2 Python roadmap items.",
+      "title": "Wave-1 Digital/QDI/Verilog Scope vs. Wave-2 Cryo-QEC & Pelgrom Analog Roadmap",
+      "witnesses": [
+        "TheiaSilicon.SymbolicAndHybridLifterLaws.SHL_04_positive_cone_coprocessor_busy_interlock_holds_caller_latch_and_blocks_commit"
+      ]
+    }
+  ],
+  "lean_manifest_name": "«theia-silicon»",
+  "lean_package": "theia-silicon",
+  "lean_root_namespace": "TheiaSilicon",
+  "lean_verification": {
+    "authored_theorem_count": 12,
+    "axioms_allowed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "c3_verified": true,
+    "canonical_visible_total": 12,
+    "compiler_auxiliary_count": 0,
+    "public_visible_total": 12,
+    "retained_count": 11,
+    "retained_renamed_count": 1,
+    "sorry_count": 0
+  },
+  "license": "LicenseRef-MITNC-1.1",
+  "license_spdx": "LicenseRef-MITNC-1.1",
+  "package": "theia-silicon",
+  "pypi_dist": "theia-silicon",
+  "pypi_distribution_name": "theia-silicon",
+  "python_import_package": "theia_silicon",
+  "python_package": "theia_silicon",
+  "rc_jan1_final_build_epoch": 1798617600,
+  "rc_jan1_pass3_build_epoch": 1798639200,
+  "rc_jan1_pass4_source_date_epoch": 1798761600,
+  "rc_jan1_pass5_source_date_epoch": 1798761600,
+  "release_provenance": {
+    "canonical_source_revision": "5afb596f5ac9c4370be84dd14946272c01207e23",
+    "export_specification_digest": "3473d942280e3ea08ba10a022c8611b82127a9c9b5a6d6d0b19d7fab6c7cd1c1",
+    "export_toolchain_digest": "a52c21609d29f993fc9535953d48e8baac9fb03a27403c9c98d5d5b270b550bd",
+    "export_toolchain_file_count": 9,
+    "export_toolchain_revision": "89ffbc4f5c657c3d181d5bab1cb8ea6942b2b845",
+    "immutable_snapshot_used": true,
+    "lake_build_mode": "offline_local_cache_override"
+  },
+  "repository_url": "https://github.com/OperatorPhoenix/theia-silicon",
+  "schema_version": "open-library-release-manifest/v1",
+  "source_date_epoch": 1798567218,
+  "upstream_dependencies": {
+    "allowed_lean_requires": [
+      "mathlib",
+      "arche",
+      "theia"
+    ],
+    "lean": [
+      {
+        "name": "mathlib",
+        "rev": "v4.32.1"
+      },
+      {
+        "git": "https://github.com/OperatorPhoenix/arche-dynamics.git",
+        "name": "arche",
+        "rev": "cc973472080d9868fef4df77b89499f61b3c2362"
+      },
+      {
+        "git": "https://github.com/OperatorPhoenix/theia.git",
+        "name": "theia",
+        "rev": "0a77d21084a2e227a97b3a2c36c564e34cc3d6db"
+      }
+    ],
+    "python": [
+      "numpy>=1.24",
+      "arche-dynamics>=0.1.0",
+      "theia>=0.1.0"
+    ],
+    "strict_dag_isolated": true
+  },
+  "upstream_pins": {
+    "arche-dynamics": {
+      "bare_git_rev": "f720290e39d7e282e2d97f2bce05de5dc96db210",
+      "pypi_distribution": "arche-dynamics",
+      "version": "0.1.6"
+    },
+    "theia": {
+      "bare_git_rev": "93c83fe25a1783a3706cd325d8875fc76d725d34",
+      "pypi_distribution": "theia-dynamics",
+      "version": "0.1.6"
+    }
+  },
+  "v012_build_timestamp_epoch": 1798606800,
+  "version": "0.1.6"
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theia-silicon"
+version = "0.1.6"
+description = "THEIA Silicon Spoke: Typed Bounded Python-to-Hypergraph Compiler, ROBDD/CEGAR Exact Quotient, Hybrid Mode-A/B Co-Processor, QDI/Verilog Synthesis & Standard-Cell EDA Verification"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=1.24",
+    "arche-dynamics>=0.1.6,<0.2",
+    "theia-dynamics>=0.1.6,<0.2",
+]
+
+[project.scripts]
+theia-silicon = "theia_silicon.cli:main"
+
+[project.entry-points."theia_dynamics.spokes"]
+silicon = "theia_silicon.spoke:get_spoke"
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/theia-silicon"
+Repository = "https://github.com/OperatorPhoenix/theia-silicon"
+Issues = "https://github.com/OperatorPhoenix/theia-silicon/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["theia_silicon*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.c", "*.h", "*.json", "*.html", "*.css", "*.js", "*.ico", "*.csv", "*.jsonl", "*.md", "*.txt"]

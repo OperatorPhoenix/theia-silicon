@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" width="1080" height="420" role="img" aria-label="THEIA Silicon Python to Verified Self-Timed Circuit Pipeline">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17130f"/>
+      <stop offset="100%" stop-color="#1f1914"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#272019"/>
+      <stop offset="100%" stop-color="#1d1813"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e39d3b"/>
+      <stop offset="100%" stop-color="#f2ba66"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e39d3b"/>
+    </marker>
+  </defs>
+
+  <rect width="1080" height="420" rx="14" fill="url(#bgGrad)" stroke="#3e352c" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#f2ba66" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="0.5">
+    THEIA SILICON · FROM BLOATED PYTHON TO PROVABLY MINIMAL SELF-TIMED HARDWARE
+  </text>
+  <text x="32" y="65" fill="#b7a794" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
+    Exact behavioral compression strips 100% of dead timers &amp; clones, proves load-bearing memory cannot be dropped, and exports verified Verilog RTL.
+  </text>
+
+  <!-- Stage 1: Bounded Python -->
+  <rect x="30" y="92" width="224" height="252" rx="10" fill="url(#cardGrad)" stroke="#4c4034" stroke-width="1.5"/>
+  <rect x="30" y="92" width="224" height="32" rx="10" fill="#2f261e"/>
+  <text x="44" y="113" fill="#f2ba66" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">1. BOUNDED PYTHON INPUT</text>
+  <text x="44" y="144" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="11">@state class State:</text>
+  <text x="52" y="164" fill="#8ad8a8" font-family="ui-monospace, Consolas, monospace" font-size="11">valve_stage: Enum[6]</text>
+  <text x="52" y="182" fill="#8ad8a8" font-family="ui-monospace, Consolas, monospace" font-size="11">diag_panel: Bool</text>
+  <text x="52" y="200" fill="#8ad8a8" font-family="ui-monospace, Consolas, monospace" font-size="11">purge_armed: Bool</text>
+  <text x="52" y="220" fill="#e57c6c" font-family="ui-monospace, Consolas, monospace" font-size="11">cosmetic_led_timer: U4</text>
+  <text x="52" y="238" fill="#e57c6c" font-family="ui-monospace, Consolas, monospace" font-size="11">unused_telemetry: U4</text>
+  <text x="52" y="256" fill="#e57c6c" font-family="ui-monospace, Consolas, monospace" font-size="11">shadow_purge_clone: B1</text>
+  <rect x="44" y="274" width="196" height="54" rx="6" fill="#16120e" stroke="#3e352c"/>
+  <text x="54" y="294" fill="#d5c7b4" font-family="ui-monospace, Consolas, monospace" font-size="11">Declared: 14 state bits</text>
+  <text x="54" y="313" fill="#b7a794" font-family="ui-monospace, Consolas, monospace" font-size="11">Raw lowered: 682 nodes</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="256" y1="218" x2="288" y2="218" stroke="#e39d3b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2: Exact Quotient -->
+  <rect x="294" y="92" width="236" height="252" rx="10" fill="url(#cardGrad)" stroke="#4c4034" stroke-width="1.5"/>
+  <rect x="294" y="92" width="236" height="32" rx="10" fill="#2f261e"/>
+  <text x="308" y="113" fill="#f2ba66" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">2. EXACT BLOAT ELIMINATION</text>
+
+  <rect x="308" y="136" width="208" height="82" rx="6" fill="#261816" stroke="#7d3b32"/>
+  <text x="318" y="155" fill="#f08b7b" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">STRIPPED (0 BEHAVIORAL LOSS)</text>
+  <text x="318" y="174" fill="#e8c8c2" font-family="ui-monospace, Consolas, monospace" font-size="10.5">&#x2717; cosmetic_led_timer (4b)</text>
+  <text x="318" y="191" fill="#e8c8c2" font-family="ui-monospace, Consolas, monospace" font-size="10.5">&#x2717; unused_telemetry (4b)</text>
+  <text x="318" y="208" fill="#e8c8c2" font-family="ui-monospace, Consolas, monospace" font-size="10.5">&#x2717; shadow_purge_clone (clone)</text>
+
+  <rect x="308" y="228" width="208" height="100" rx="6" fill="#15241c" stroke="#2f6f4c"/>
+  <text x="318" y="247" fill="#6ee09d" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">PROVED INCOMPRESSIBLE</text>
+  <text x="318" y="266" fill="#cfeede" font-family="ui-monospace, Consolas, monospace" font-size="10.5">&#x2713; purge_armed (horizon k=3)</text>
+  <text x="318" y="283" fill="#cfeede" font-family="ui-monospace, Consolas, monospace" font-size="10.5">&#x2713; valve_stage + diag_panel</text>
+  <text x="318" y="303" fill="#9cd7b6" font-family="system-ui, sans-serif" font-size="10.5">Concrete witness sequence proves</text>
+  <text x="318" y="317" fill="#9cd7b6" font-family="system-ui, sans-serif" font-size="10.5">dropping any bit breaks Stage 3.</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="532" y1="218" x2="564" y2="218" stroke="#e39d3b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3: Non-Negative Circuit -->
+  <rect x="570" y="92" width="224" height="252" rx="10" fill="url(#cardGrad)" stroke="#4c4034" stroke-width="1.5"/>
+  <rect x="570" y="92" width="224" height="32" rx="10" fill="#2f261e"/>
+  <text x="584" y="113" fill="#f2ba66" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">3. SELF-TIMED CIRCUIT</text>
+
+  <!-- Mini stylized non-negative graph -->
+  <line x1="608" y1="168" x2="676" y2="152" stroke="#6ee09d" stroke-width="2"/>
+  <line x1="608" y1="168" x2="676" y2="206" stroke="#e39d3b" stroke-width="2"/>
+  <line x1="608" y1="224" x2="676" y2="206" stroke="#6ee09d" stroke-width="2"/>
+  <line x1="676" y1="152" x2="754" y2="180" stroke="#6ee09d" stroke-width="2"/>
+  <line x1="676" y1="206" x2="754" y2="180" stroke="#6ee09d" stroke-width="2"/>
+  <circle cx="608" cy="168" r="12" fill="#2d4f6b" stroke="#7ec8f2" stroke-width="1.8"/>
+  <circle cx="608" cy="224" r="12" fill="#2d4f6b" stroke="#7ec8f2" stroke-width="1.8"/>
+  <circle cx="676" cy="152" r="13" fill="#4f3918" stroke="#f2ba66" stroke-width="2"/>
+  <circle cx="676" cy="206" r="13" fill="#4f3918" stroke="#f2ba66" stroke-width="2"/>
+  <circle cx="754" cy="180" r="13" fill="#1e4d33" stroke="#6ee09d" stroke-width="2"/>
+  <text x="598" y="172" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="9">IN</text>
+  <text x="665" y="156" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="9">MEM</text>
+  <text x="742" y="184" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="9">OUT</text>
+
+  <rect x="584" y="246" width="196" height="82" rx="6" fill="#16120e" stroke="#3e352c"/>
+  <text x="594" y="266" fill="#6ee09d" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">14 &#x2192; 5 state bits (-64%)</text>
+  <text x="594" y="284" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="11">682 &#x2192; 345 coords</text>
+  <text x="594" y="302" fill="#b7a794" font-family="ui-monospace, Consolas, monospace" font-size="10.5">0 negative edges (s&#x2208;{0,+1})</text>
+  <text x="594" y="319" fill="#b7a794" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Hybrid Mode-B: O(1) loops</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="796" y1="218" x2="828" y2="218" stroke="#e39d3b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4: Silicon & EDA Output -->
+  <rect x="834" y="92" width="216" height="252" rx="10" fill="url(#cardGrad)" stroke="#4c4034" stroke-width="1.5"/>
+  <rect x="834" y="92" width="216" height="32" rx="10" fill="#2f261e"/>
+  <text x="848" y="113" fill="#f2ba66" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">4. VERIFIED SILICON</text>
+
+  <rect x="848" y="138" width="188" height="56" rx="6" fill="#15241c" stroke="#2f6f4c"/>
+  <circle cx="864" cy="156" r="5" fill="#52c484"/>
+  <text x="876" y="160" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">IEEE-1364 Verilog</text>
+  <text x="858" y="180" fill="#9cd7b6" font-family="ui-monospace, Consolas, monospace" font-size="10.5">.v RTL + _tb.v (0-bit err)</text>
+
+  <rect x="848" y="204" width="188" height="56" rx="6" fill="#15241c" stroke="#2f6f4c"/>
+  <circle cx="864" cy="222" r="5" fill="#52c484"/>
+  <text x="876" y="226" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">Physical Realization</text>
+  <text x="858" y="246" fill="#9cd7b6" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Kirchhoff KCL + CRN</text>
+
+  <rect x="848" y="270" width="188" height="58" rx="6" fill="#15241c" stroke="#2f6f4c"/>
+  <circle cx="864" cy="288" r="5" fill="#52c484"/>
+  <text x="876" y="292" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">O(|V|+|E|) EDA DRC</text>
+  <text x="858" y="312" fill="#9cd7b6" font-family="ui-monospace, Consolas, monospace" font-size="10.5">1.57M virtual coords OK</text>
+
+  <!-- Footer ribbon -->
+  <rect x="30" y="362" width="1020" height="38" rx="8" fill="#14100c" stroke="#3e352c"/>
+  <text x="48" y="385" fill="#e39d3b" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">TRY IN 30 SECONDS:</text>
+  <text x="196" y="385" fill="#efe5d5" font-family="ui-monospace, Consolas, monospace" font-size="11.5">theia-silicon compile-file examples/valve_safety_interlock.py |   Launch_THEIA_Silicon.bat</text>
+</svg>
